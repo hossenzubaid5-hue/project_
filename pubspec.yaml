@@ -38,6 +38,7 @@ dependencies:
   dio: ^5.11.1
   get: ^4.7.3
   url_launcher: ^6.3.3
+  image_picker: ^1.2.4
 
 dev_dependencies:
   flutter_test:

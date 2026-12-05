@@ -1,3 +1,4 @@
+
 import 'package:buy_your_self/features/auth/presentation/controllers/auth_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -5,7 +6,7 @@ import 'package:get/get.dart';
 class RegisterPage extends GetView<AuthController> {
   const RegisterPage({super.key});
 
-  void submitRegistration() {
+    void submitRegistration() {
     controller.register(
       name: controller.nameController.text,
       email: controller.emailController.text,
@@ -55,7 +56,7 @@ class RegisterPage extends GetView<AuthController> {
 
             const SizedBox(height: 20),
 
-            Obx(
+             Obx(
               () => DropdownButton<String>(
                 isExpanded: true,
                 value: controller.selectedRole.value,
@@ -93,16 +94,16 @@ class RegisterPage extends GetView<AuthController> {
               );
             }),
 
-            Obx(() {
-              if (controller.errorMessage.value.isEmpty) {
-                return const SizedBox.shrink();
-              }
-
-              return Text(
-                controller.errorMessage.value,
-                style: const TextStyle(color: Colors.red),
-              );
-            }),
+              Obx(() {
+                if (controller.errorMessage.value.isEmpty) {
+                  return const SizedBox.shrink();
+                }
+          
+                return Text(
+                  controller.errorMessage.value,
+                  style: const TextStyle(color: Colors.red),
+                );
+              }),
           ],
         ),
       ),
